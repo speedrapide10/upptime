@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "portfolio",
     "status": "up",
-    "uptime": "78.28%",
+    "uptime": "78.29%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 193,
     "timeDay": 2,
-    "timeWeek": 8,
+    "timeWeek": 6,
     "timeMonth": 10,
-    "timeYear": 118,
+    "timeYear": 117,
     "dailyMinutesDown": {}
   },
   {
@@ -30,9 +30,9 @@
     "uptimeYear": "100.00%",
     "time": 9,
     "timeDay": 2,
-    "timeWeek": 7,
+    "timeWeek": 6,
     "timeMonth": 11,
-    "timeYear": 8,
+    "timeYear": 7,
     "dailyMinutesDown": {}
   },
   {
@@ -47,8 +47,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 8,
-    "timeDay": 2,
-    "timeWeek": 7,
+    "timeDay": 3,
+    "timeWeek": 5,
     "timeMonth": 10,
     "timeYear": 7,
     "dailyMinutesDown": {}
@@ -64,11 +64,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 8,
-    "timeDay": 2,
-    "timeWeek": 7,
-    "timeMonth": 11,
-    "timeYear": 7,
+    "time": 9,
+    "timeDay": 105,
+    "timeWeek": 35,
+    "timeMonth": 17,
+    "timeYear": 8,
     "dailyMinutesDown": {}
   }
 ]
